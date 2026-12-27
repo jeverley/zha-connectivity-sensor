@@ -3,7 +3,7 @@ pytest-asyncio
 homeassistant
 zha
 zha-quirks
-pytest-homeassistant-custom-component
+pytest-homeassistant[bluetooth]
 aiousbwatcher
 universal-silabs-flasher
 ha-silabs-firmware-client

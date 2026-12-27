@@ -4,7 +4,7 @@ on:
   push:
   pull_request:
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
@@ -16,4 +16,5 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install -r requirements_test_functional.txt
+      - run: python .github/scripts/check_ha_version.py
       - run: pytest tests/functional/ -v

@@ -16,4 +16,5 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install -r requirements_test_contract.txt
+      - run: python .github/scripts/check_ha_version.py
       - run: pytest tests/test_zha_contract.py -v

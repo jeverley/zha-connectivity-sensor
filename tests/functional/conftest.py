@@ -2,7 +2,7 @@
 
 Fakes stand in only for ZHA's own data (a device/gateway shape), never for
 HA's own device/entity registries or config-entry machinery; those are
-exercised for real via pytest-homeassistant-custom-component. See
+exercised for real via pytest-homeassistant. See
 ../test_zha_contract.py for the independent check that these fakes'
 shape still matches ZHA's real classes.
 """
@@ -18,13 +18,11 @@ import pytest
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.zha_connectivity_sensor import DOMAIN
 from custom_components.zha_connectivity_sensor.binary_sensor import _unique_id
 from custom_components.zha_connectivity_sensor.helpers import ZHA_DOMAIN
-
-pytest_plugins = "pytest_homeassistant_custom_component"
 
 
 @pytest.fixture(autouse=True)
